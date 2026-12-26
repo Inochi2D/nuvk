@@ -15,3 +15,11 @@ out/
 # Python generated shenanigans.
 __*__
 .vscode
+
+# Meson stuff
+subprojects/*
+.wraplock
+
+# Meson & dub build artifacts.
+build/
+out/

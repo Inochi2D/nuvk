@@ -1,0 +1,9 @@
+[submodule "subprojects/nulib"]
+	path = subprojects/nulib
+	url = git@github.com:Inochi2D/nulib.git
+[submodule "subprojects/numem"]
+	path = subprojects/numem
+	url = git@github.com:Inochi2D/numem.git
+[submodule "subprojects/nurt"]
+	path = subprojects/nurt
+	url = git@github.com:Inochi2D/nurt.git
