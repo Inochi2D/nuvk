@@ -1,17 +1,12 @@
 vulkan_loader_dep = dependency('vulkan')
+
+fs = import('fs')
+
+sources = fs.read('generated.txt', encoding: 'utf-8').strip().split('\n')
 if vulkan_loader_dep.found()
 	
 	vulkan_headers = include_directories('source/')
-	vulkan_sources = files(
-
-		# Fixed sources.
-		'source/vulkan/core.d',
-		'source/vulkan/defines.d',
-		'source/vulkan/eh.d',
-		'source/vulkan/loader.d',
-		'source/vulkan/patches.d',
-		'source/vulkan/win32.d',
-	)
+	vulkan_sources = files(sources)
 	vulkan_lib = static_library(
 		'nuvk_vulkan',
 		vulkan_sources,
